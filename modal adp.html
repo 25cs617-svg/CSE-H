@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration</title>
+  <style>
+    body {
+        background-image: url("https://tse4.mm.bing.net/th/id/OIP.V-dvVlhKbePWpt2UPJJKgAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3");
+      font-family: Arial, sans-serif;
+      background-color: aliceblue;
+      background-repeat: no-repeat;
+      background-size: cover;
+      bac
+    }
+    h2 {
+      text-align: center;
+    }
+    form {
+      width: 300px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 8px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Student Registration Form</h2>
+  <form>
+    <label>Full Name:</label>
+    <input type="text" required>
+
+    <label>Email:</label>
+    <input type="email" required>
+
+    <label>Phone:</label>
+    <input type="number" required>
+
+    <label>Gender:</label>
+    <select required>
+      <option value="">--Select--</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+
+    <label>Course:</label>
+    <input type="text" name="course" required>
+
+    <button type="submit">Register</button>
+  </form>
+
+</body>
+</html>
